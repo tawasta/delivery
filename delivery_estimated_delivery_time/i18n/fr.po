@@ -23,11 +23,15 @@ msgid "Active"
 msgstr "Actif"
 
 #. module: delivery_estimated_delivery_time
+#. odoo-python
+#: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 #, python-format
 msgid "%(min)s days"
 msgstr "%(min)s jours"
 
 #. module: delivery_estimated_delivery_time
+#. odoo-python
+#: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 #, python-format
 msgid "%(min)s-%(max)s days"
 msgstr "%(min)s-%(max)s jours"
@@ -127,6 +131,8 @@ msgstr ""
 "ne correspond au pays destination."
 
 #. module: delivery_estimated_delivery_time
+#. odoo-python
+#: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 msgid "N/A"
 msgstr "N/A"
 

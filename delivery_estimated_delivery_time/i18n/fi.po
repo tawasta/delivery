@@ -78,7 +78,12 @@ msgstr ""
 #. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_exceptions__days
 msgid "Days"
-msgstr "Päivät"
+msgstr "Päivää"
+
+#. module: delivery_estimated_delivery_time
+#: model:ir.ui.menu,name:delivery_estimated_delivery_time.menu_delivery_estimated_time_root
+msgid "Delivery Times"
+msgstr "Toimitusajat"
 
 #. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_rule__country_id

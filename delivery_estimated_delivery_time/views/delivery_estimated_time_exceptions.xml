@@ -49,8 +49,8 @@
     <menuitem
         id="menu_delivery_estimated_time_exceptions"
         name="Estimated Delivery Time Exceptions"
-        parent="sale.menu_sale_config"
+        parent="delivery_estimated_delivery_time.menu_delivery_estimated_time_root"
         action="delivery_estimated_time_exceptions_action"
-        sequence="46"
+        sequence="20"
     />
 </odoo>
