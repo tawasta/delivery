@@ -6,10 +6,16 @@
         <field name="inherit_id" ref="sale.view_order_form" />
         <field name="arch" type="xml">
             <field name="picking_policy" position="after">
-                <field name="estimated_delivery_time" />
+                <field
+                    name="estimated_delivery_time"
+                    groups="sales_team.group_sale_salesman"
+                    options="{'no_create': True, 'no_quick_create': True, 'no_open': True}"
+                />
                 <field
                     name="estimated_delivery_time_exceptions"
                     widget="many2many_tags"
+                    groups="sales_team.group_sale_salesman"
+                    options="{'no_create': True, 'no_quick_create': True, 'no_open': True}"
                 />
                 <field name="delivery_time_range" />
             </field>
