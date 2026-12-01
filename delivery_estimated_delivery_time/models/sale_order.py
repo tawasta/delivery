@@ -31,13 +31,10 @@ class SaleOrder(models.Model):
             order.estimated_delivery_time = order._match_estimated_delivery_rule()
 
     def _match_estimated_delivery_rule(self):
-        """Return the active rule for the shipping country, or the fallback.
-
-        When several rules share the same country, the one with the lowest
-        id wins. Falls back to the rule with an empty country; if neither
-        exists, returns an empty recordset so the field stays empty.
-        """
-        rules = self.env["delivery.estimated.time.rule"]
+        """Return the active rule for the shipping country, or the fallback."""
+        # Sudo, because the user may not have access to the
+        # delivery.estimated.time.rule model.
+        rules = self.env["delivery.estimated.time.rule"].sudo()
         country = self.partner_shipping_id.country_id
         if country:
             rule = rules.search([("country_id", "=", country.id)], limit=1)
@@ -52,11 +49,12 @@ class SaleOrder(models.Model):
     )
     def _compute_delivery_time_range(self):
         for order in self:
-            if order.estimated_delivery_time:
-                min_days = order.estimated_delivery_time.base_min_days
-                max_days = order.estimated_delivery_time.base_max_days
+            rule = order.estimated_delivery_time.sudo()
+            if rule:
+                min_days = rule.base_min_days
+                max_days = rule.base_max_days
 
-                for exception in order.estimated_delivery_time_exceptions:
+                for exception in order.estimated_delivery_time_exceptions.sudo():
                     min_days += exception.days
                     max_days += exception.days
 
