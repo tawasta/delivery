@@ -27,14 +27,14 @@ msgstr "Actif"
 #: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 #, python-format
 msgid "%(min)s days"
-msgstr "%(min)s jours"
+msgstr "%(min)s jours ouvrés"
 
 #. module: delivery_estimated_delivery_time
 #. odoo-python
 #: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 #, python-format
 msgid "%(min)s-%(max)s days"
-msgstr "%(min)s-%(max)s jours"
+msgstr "%(min)s-%(max)s jours ouvrés"
 
 #. module: delivery_estimated_delivery_time
 #: model_terms:ir.ui.view,arch_db:delivery_estimated_delivery_time.delivery_estimated_time_rule_view_form

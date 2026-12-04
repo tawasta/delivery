@@ -37,6 +37,21 @@
         </field>
     </record>
 
+    <record id="delivery_estimated_time_exceptions_view_search" model="ir.ui.view">
+        <field name="name">delivery.estimated.time.exceptions.search</field>
+        <field name="model">delivery.estimated.time.exceptions</field>
+        <field name="arch" type="xml">
+            <search string="Search Estimated Delivery Time Exceptions">
+                <field name="name" />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active', '=', False)]"
+                />
+            </search>
+        </field>
+    </record>
+
     <record
         id="delivery_estimated_time_exceptions_action"
         model="ir.actions.act_window"

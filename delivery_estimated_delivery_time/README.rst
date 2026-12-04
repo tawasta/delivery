@@ -21,18 +21,25 @@ time for the order.
 Configuration
 =============
 
-*  Under Sales > Configuration > Estimated Delivery Times you can define rules
+*  Under Sales > Delivery times > Estimated Delivery Times you can define rules
    with the destination country and the base minimum and maximum delivery time
    in days. A rule without a destination country acts as a fallback for
    destinations that have no dedicated rule.
 
-*  Under Sales > Configuration > Estimated Delivery Exceptions you can define
+*  Under Sales > Delivery times > Estimated Delivery Time Exceptions you can define
    exceptions that can be selected on the sale order. Each exception has a name
    and a number of days that will be added to the base delivery time when selected.
 
+*  Both lists have an "Archived" filter in their search view, use it to find an
+   archived rule or exception and unarchive it from the form view.
+
 Usage
 =====
-\-
+
+*  The estimated delivery time base and the exceptions are matched from the
+   shipping address country while the order is a quotation. On a confirmed,
+   locked or cancelled order the fields are read only, so the estimate shown
+   when the order was confirmed is preserved.
 
 Known issues / Roadmap
 ======================
