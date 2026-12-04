@@ -3,18 +3,20 @@
     <record id="view_order_form_est_time" model="ir.ui.view">
         <field name="name">sale.order.view.form.estimated.delivery.time</field>
         <field name="model">sale.order</field>
-        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="inherit_id" ref="sale_stock.view_order_form_inherit_sale_stock" />
         <field name="arch" type="xml">
             <field name="picking_policy" position="after">
                 <field
                     name="estimated_delivery_time"
                     groups="sales_team.group_sale_salesman"
+                    readonly="state not in ['draft', 'sent']"
                     options="{'no_create': True, 'no_quick_create': True, 'no_open': True}"
                 />
                 <field
                     name="estimated_delivery_time_exceptions"
                     widget="many2many_tags"
                     groups="sales_team.group_sale_salesman"
+                    readonly="state not in ['draft', 'sent']"
                     options="{'no_create': True, 'no_quick_create': True, 'no_open': True}"
                 />
                 <field name="delivery_time_range" />

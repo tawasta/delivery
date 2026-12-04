@@ -87,6 +87,7 @@ msgstr "Toimitusajat"
 
 #. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_rule__country_id
+#: model:ir.ui.view,arch_db:delivery_estimated_delivery_time.delivery_estimated_time_rule_view_search
 msgid "Destination Country"
 msgstr "Kohdemaa"
 
@@ -137,6 +138,11 @@ msgid "Estimated delivery time range for the order."
 msgstr "Arvioitu toimitusaikaväli tilaukselle."
 
 #. module: delivery_estimated_delivery_time
+#: model:ir.ui.view,arch_db:delivery_estimated_delivery_time.delivery_estimated_time_rule_view_search
+msgid "Group By"
+msgstr "Ryhmittele"
+
+#. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_exceptions__id
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_rule__id
 msgid "ID"
@@ -168,7 +174,7 @@ msgstr ""
 #: code:addons/delivery_estimated_delivery_time/models/sale_order.py:0
 #, python-format
 msgid "N/A"
-msgstr ""
+msgstr "Ei saatavilla"
 
 #. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,field_description:delivery_estimated_delivery_time.field_delivery_estimated_time_exceptions__name
@@ -187,6 +193,16 @@ msgid "Sales Order"
 msgstr "Myyntitilaus"
 
 #. module: delivery_estimated_delivery_time
+#: model:ir.ui.view,arch_db:delivery_estimated_delivery_time.delivery_estimated_time_exceptions_view_search
+msgid "Search Estimated Delivery Time Exceptions"
+msgstr "Etsi arvioidun toimitusajan poikkeuksia"
+
+#. module: delivery_estimated_delivery_time
+#: model:ir.ui.view,arch_db:delivery_estimated_delivery_time.delivery_estimated_time_rule_view_search
+msgid "Search Estimated Delivery Time Rules"
+msgstr "Etsi arvioidun toimitusajan sääntöjä"
+
+#. module: delivery_estimated_delivery_time
 #: model:ir.model.fields,help:delivery_estimated_delivery_time.field_sale_order__estimated_delivery_time
 msgid "Select estimated delivery time"
 msgstr "Valitse arvioitu toimitusaika"
@@ -195,3 +211,18 @@ msgstr "Valitse arvioitu toimitusaika"
 #: model:ir.model.fields,help:delivery_estimated_delivery_time.field_sale_order__estimated_delivery_time_exceptions
 msgid "Select estimated delivery time exceptions"
 msgstr "Valitse arvioidun toimitusajan poikkeukset"
+
+#. module: delivery_estimated_delivery_time
+#: model:ir.model.constraint,message:delivery_estimated_delivery_time.constraint_delivery_estimated_time_rule_base_max_days_non_negative
+msgid "The base maximum delivery days must be non-negative."
+msgstr "Perusmaksimi (pv) on oltava ei-negatiivinen."
+
+#. module: delivery_estimated_delivery_time
+#: model:ir.model.constraint,message:delivery_estimated_delivery_time.constraint_delivery_estimated_time_rule_base_min_lte_max
+msgid "The base minimum days cannot be greater than the maximum days."
+msgstr "Perusminimi (pv) ei voi olla suurempi kuin perusmaksimi (pv)."
+
+#. module: delivery_estimated_delivery_time
+#: model:ir.model.constraint,message:delivery_estimated_delivery_time.constraint_delivery_estimated_time_rule_base_min_days_non_negative
+msgid "The base minimum delivery days must be non-negative."
+msgstr "Perusminimi (pv) on oltava ei-negatiivinen."

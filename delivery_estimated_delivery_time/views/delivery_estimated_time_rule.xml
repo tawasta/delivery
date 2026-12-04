@@ -44,6 +44,29 @@
     </record>
 
 
+    <record id="delivery_estimated_time_rule_view_search" model="ir.ui.view">
+        <field name="name">delivery.estimated.time.rule.search</field>
+        <field name="model">delivery.estimated.time.rule</field>
+        <field name="arch" type="xml">
+            <search string="Search Estimated Delivery Time Rules">
+                <field name="name" />
+                <field name="country_id" />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active', '=', False)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        string="Destination Country"
+                        name="group_by_country"
+                        context="{'group_by': 'country_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
     <record id="delivery_estimated_time_rule_action" model="ir.actions.act_window">
         <field name="name">Estimated Delivery Times</field>
         <field name="res_model">delivery.estimated.time.rule</field>

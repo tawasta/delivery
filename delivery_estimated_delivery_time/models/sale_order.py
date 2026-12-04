@@ -28,6 +28,10 @@ class SaleOrder(models.Model):
     def _compute_estimated_delivery_time(self):
         """Match the delivery time rule for the shipping address country."""
         for order in self:
+            # A confirmed order must keep the estimate it was confirmed with,
+            # so a later shipping address change must not overwrite the rule.
+            if order.state not in ("draft", "sent"):
+                continue
             order.estimated_delivery_time = order._match_estimated_delivery_rule()
 
     def _match_estimated_delivery_rule(self):
