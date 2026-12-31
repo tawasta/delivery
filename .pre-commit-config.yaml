@@ -140,8 +140,8 @@ repos:
     rev: v1.2.1
     hooks:
       - id: ensure-finnish-translation
-  - repo: https://github.com/mondeja/pre-commit-po-hooks
-    rev: v1.7.3
+  - repo: https://github.com/tawasta/pre-commit-po-hooks
+    rev: v1.7.4
     hooks:
       - id: untranslated-messages
   - repo: https://github.com/tawasta/github-workflows.git

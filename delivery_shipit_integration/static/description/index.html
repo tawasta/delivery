@@ -382,7 +382,7 @@ printing</p>
 <li><a class="reference internal" href="#installation" id="toc-entry-2">Installation</a></li>
 <li><a class="reference internal" href="#configuration" id="toc-entry-3">Configuration</a><ul>
 <li><a class="reference internal" href="#shipit-configuration" id="toc-entry-4">Shipit configuration</a></li>
-<li><a class="reference internal" href="#shipping-methods" id="toc-entry-5">Shipping methods</a></li>
+<li><a class="reference internal" href="#delivery-methods" id="toc-entry-5">Delivery methods</a></li>
 <li><a class="reference internal" href="#package-types" id="toc-entry-6">Package types</a></li>
 </ul>
 </li>
@@ -431,24 +431,30 @@ individual.</p>
 <p><img alt="Shipit settings" src="https://raw.githubusercontent.com/tawasta/delivery/19.0/delivery_shipit_integration/static/description/shipit_settings.png" /></p>
 </li>
 </ol>
+<p>You are ready to send shipments now, and should have all your services
+ready to go.</p>
 </div>
-<div class="section" id="shipping-methods">
-<h2><a class="toc-backref" href="#toc-entry-5">Shipping methods</a></h2>
-<p>This will fetch the available services and create them in
-<tt class="docutils literal">Shipping methods</tt>. You can go to
-<tt class="docutils literal">Inventory &gt; Configuration &gt; Delivery &gt; Shipping Methods</tt> and see
-what’s available and configure them further.</p>
+<div class="section" id="delivery-methods">
+<h2><a class="toc-backref" href="#toc-entry-5">Delivery methods</a></h2>
+<p>The synchronization in previous step fetches the available services and
+creates them in <tt class="docutils literal">Delivery methods</tt>. You can go to
+<tt class="docutils literal">Inventory &gt; Configuration &gt; Delivery &gt; Delivery Methods</tt> and see
+what’s available. By opening s delivery method, you can make some
+additional configurations.</p>
 <p><tt class="docutils literal">Shipit Allowed Additional Services</tt> are updated automatically when
 you sync Shipit services <tt class="docutils literal">Shipit Allowed Package Types</tt> need to be
 applied manually at the moment <tt class="docutils literal">Shipit Default Additional Services</tt>
 can be set to always suggest certain service on new deliveries using
-this shipping method</p>
+this delivery method</p>
 <p><img alt="Shipit shipping method" src="https://raw.githubusercontent.com/tawasta/delivery/19.0/delivery_shipit_integration/static/description/shipit_shipping_method.png" /></p>
+<p>You can set default dimensions for a delivery method here. They are used
+when actual packages are not used.</p>
 </div>
 <div class="section" id="package-types">
 <h2><a class="toc-backref" href="#toc-entry-6">Package types</a></h2>
 <p>If you use packaging, you can configure different package types to use.
-Go to <tt class="docutils literal">Inventory &gt; Configuration &gt; Package Types</tt></p>
+Go to <tt class="docutils literal">Inventory &gt; Configuration &gt; Package Types</tt>.</p>
+<p>This is shown only if <tt class="docutils literal">Packages</tt> are enabled in Odoo.</p>
 <p>You can create carrier-spesific package types here. Regarding Shipit,
 the important part is <tt class="docutils literal">Shipit Package Type</tt>. Available package types
 are listed there, and you should pick one.</p>
@@ -513,6 +519,8 @@ type, disabled temporarily</li>
 </div>
 <div class="section" id="changelog">
 <h1><a class="toc-backref" href="#toc-entry-12">Changelog</a></h1>
+<p>19.0.1.0.0 (2026-09-23)</p>
+<p>Migration to 19.0</p>
 <p>17.0.2.6.0 (2026-09-17)</p>
 <ul class="simple">
 <li>Multicompany support</li>

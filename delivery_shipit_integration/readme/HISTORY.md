@@ -1,3 +1,7 @@
+19.0.1.0.0 (2026-09-23)
+
+Migration to 19.0
+
 17.0.2.6.0 (2026-09-17)
 
 - Multicompany support

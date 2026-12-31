@@ -17,6 +17,7 @@ SHIPIT_CARRIERS = [
     ("bring", "Bring"),
     ("budbee", "Budbee"),
     ("dhl_freight", "DHL Freight"),
+    ("deutsche_post", "Deutsche Post"),
     ("dpd", "DPD"),
     ("dsv", "DSV"),
     ("fetch", "Fetch"),
